@@ -1,16 +1,22 @@
 # Sneakers Brand 
 
+**Premium Quality Sneakers. Affordable Prices.**
+
 **Team Members**
 
-1- Fatima Mohamed Zekry
+- Mohamed Khaled Abomosalam
 
-2- Jumaina Karim Naser Eldin
+- Fatima Mohamed Zekry
 
-3- Mohamed Abdelwahed Roushdy
+- Jumaina Karim Naser Eldin
 
-4- Mohamed Khaled Abomosalam
+- Mohamed Abdelwahed Roushdy
 
-5- Olivia Ashraf Meshreky
+- Olivia Ashraf Meshreky
+
+**Instructor**
+
+Sara Meklad
 
 **Project Overview**
 
